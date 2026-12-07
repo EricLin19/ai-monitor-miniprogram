@@ -1,48 +1,6 @@
 const metricHistory = {
   "openrouter_tokens": [
     {
-      "date": "2026-08-31",
-      "value": 108962590513343,
-      "label": "109.0T",
-      "unit": "7d"
-    },
-    {
-      "date": "2026-09-01",
-      "value": 106382037991514,
-      "label": "106.4T",
-      "unit": "7d"
-    },
-    {
-      "date": "2026-09-02",
-      "value": 106434116772636,
-      "label": "106.4T",
-      "unit": "7d"
-    },
-    {
-      "date": "2026-09-03",
-      "value": 109203595069059,
-      "label": "109.2T",
-      "unit": "7d"
-    },
-    {
-      "date": "2026-09-04",
-      "value": 112356358902931,
-      "label": "112.4T",
-      "unit": "7d"
-    },
-    {
-      "date": "2026-09-05",
-      "value": 114496977350076,
-      "label": "114.5T",
-      "unit": "7d"
-    },
-    {
-      "date": "2026-09-06",
-      "value": 115463303706156,
-      "label": "115.5T",
-      "unit": "7d"
-    },
-    {
       "date": "2026-09-07",
       "value": 120195515953549,
       "label": "120.2T",
@@ -542,60 +500,60 @@ const metricHistory = {
     },
     {
       "date": "2026-11-29",
-      "value": 260773462069929,
+      "value": 260773462199621,
       "label": "260.8T",
       "unit": "7d"
     },
     {
       "date": "2026-11-30",
-      "value": 260800000000000,
-      "label": "260.8T",
+      "value": 265361301321971,
+      "label": "265.4T",
+      "unit": "7d"
+    },
+    {
+      "date": "2026-12-01",
+      "value": 264942199429998,
+      "label": "264.9T",
+      "unit": "7d"
+    },
+    {
+      "date": "2026-12-02",
+      "value": 263955822931969,
+      "label": "264.0T",
+      "unit": "7d"
+    },
+    {
+      "date": "2026-12-03",
+      "value": 264588344149920,
+      "label": "264.6T",
+      "unit": "7d"
+    },
+    {
+      "date": "2026-12-04",
+      "value": 261290536986011,
+      "label": "261.3T",
+      "unit": "7d"
+    },
+    {
+      "date": "2026-12-05",
+      "value": 250247829651558,
+      "label": "250.2T",
+      "unit": "7d"
+    },
+    {
+      "date": "2026-12-06",
+      "value": 236635619148047,
+      "label": "236.6T",
+      "unit": "7d"
+    },
+    {
+      "date": "2026-12-07",
+      "value": 236600000000000,
+      "label": "236.6T",
       "unit": "7d"
     }
   ],
   "openrouter_share": [
-    {
-      "date": "2026-08-31",
-      "value": 67,
-      "label": "67%",
-      "unit": "Top10"
-    },
-    {
-      "date": "2026-09-01",
-      "value": 65.9,
-      "label": "65.9%",
-      "unit": "Top10"
-    },
-    {
-      "date": "2026-09-02",
-      "value": 69.9,
-      "label": "69.9%",
-      "unit": "Top10"
-    },
-    {
-      "date": "2026-09-03",
-      "value": 69.9,
-      "label": "69.9%",
-      "unit": "Top10"
-    },
-    {
-      "date": "2026-09-04",
-      "value": 69.6,
-      "label": "69.6%",
-      "unit": "Top10"
-    },
-    {
-      "date": "2026-09-05",
-      "value": 69.3,
-      "label": "69.3%",
-      "unit": "Top10"
-    },
-    {
-      "date": "2026-09-06",
-      "value": 69.4,
-      "label": "69.4%",
-      "unit": "Top10"
-    },
     {
       "date": "2026-09-07",
       "value": 69.7,
@@ -1102,8 +1060,50 @@ const metricHistory = {
     },
     {
       "date": "2026-11-30",
-      "value": 76,
-      "label": "76%",
+      "value": 76.6,
+      "label": "76.6%",
+      "unit": "Top10"
+    },
+    {
+      "date": "2026-12-01",
+      "value": 76.5,
+      "label": "76.5%",
+      "unit": "Top10"
+    },
+    {
+      "date": "2026-12-02",
+      "value": 75.9,
+      "label": "75.9%",
+      "unit": "Top10"
+    },
+    {
+      "date": "2026-12-03",
+      "value": 75.6,
+      "label": "75.6%",
+      "unit": "Top10"
+    },
+    {
+      "date": "2026-12-04",
+      "value": 74.4,
+      "label": "74.4%",
+      "unit": "Top10"
+    },
+    {
+      "date": "2026-12-05",
+      "value": 73,
+      "label": "73%",
+      "unit": "Top10"
+    },
+    {
+      "date": "2026-12-06",
+      "value": 71.3,
+      "label": "71.3%",
+      "unit": "Top10"
+    },
+    {
+      "date": "2026-12-07",
+      "value": 71,
+      "label": "71%",
       "unit": "Top10"
     }
   ],
@@ -1228,7 +1228,7 @@ const metricHistory = {
       "source": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026072484/anthropicpbc-sx1ax2.htm"
     },
     {
-      "date": "2026-11-30",
+      "date": "2026-12-07",
       "value": 65000000000,
       "label": "$65B",
       "unit": "annualized revenue"
@@ -1368,6 +1368,13 @@ const metricHistory = {
     },
     {
       "date": "2026-11-30",
+      "value": 50000000000,
+      "label": "$50.0B",
+      "unit": "Annualized run rate",
+      "source": "https://www.wsj.com/tech/ai/anthropic-ipo-openai-funding-a98add56"
+    },
+    {
+      "date": "2026-12-07",
       "value": 50000000000,
       "label": "$50B",
       "unit": "annualized revenue"
@@ -1693,6 +1700,12 @@ const metricHistory = {
       "value": 1.74,
       "label": "$1.74/h",
       "unit": "H100 p25"
+    },
+    {
+      "date": "2026-12-07",
+      "value": 1.73,
+      "label": "$1.73/h",
+      "unit": "H100 p25"
     }
   ],
   "api_price_index": [
@@ -1863,6 +1876,12 @@ const metricHistory = {
       "value": 5.1,
       "label": "$5.10",
       "unit": "$/1M blended"
+    },
+    {
+      "date": "2026-12-07",
+      "value": 6.19,
+      "label": "$6.19",
+      "unit": "$/1M blended"
     }
   ],
   "revenue_per_gpu": [
@@ -2032,6 +2051,12 @@ const metricHistory = {
       "date": "2026-11-30",
       "value": 41.7,
       "label": "$41.7/day",
+      "unit": "H100 spot proxy"
+    },
+    {
+      "date": "2026-12-07",
+      "value": 41.6,
+      "label": "$41.6/day",
       "unit": "H100 spot proxy"
     }
   ],
@@ -2218,54 +2243,18 @@ const metricHistory = {
     },
     {
       "date": "2026-11-30",
+      "value": 9.034482758620689,
+      "label": "9%",
+      "unit": "ARR / exposed wage pool"
+    },
+    {
+      "date": "2026-12-07",
       "value": 5,
       "label": "5%",
       "unit": "ARR / exposed wage pool"
     }
   ],
   "token_arr_conversion": [
-    {
-      "date": "2026-08-31",
-      "value": 16766516.547707824,
-      "label": "$16.8M",
-      "unit": "ARR / annualized 1T OR tokens"
-    },
-    {
-      "date": "2026-09-01",
-      "value": 20788645.369953092,
-      "label": "$20.8M",
-      "unit": "ARR / annualized 1T OR tokens"
-    },
-    {
-      "date": "2026-09-02",
-      "value": 20778473.374874134,
-      "label": "$20.8M",
-      "unit": "ARR / annualized 1T OR tokens"
-    },
-    {
-      "date": "2026-09-03",
-      "value": 20251516.995753776,
-      "label": "$20.3M",
-      "unit": "ARR / annualized 1T OR tokens"
-    },
-    {
-      "date": "2026-09-04",
-      "value": 19683251.42548536,
-      "label": "$19.7M",
-      "unit": "ARR / annualized 1T OR tokens"
-    },
-    {
-      "date": "2026-09-05",
-      "value": 19315256.28643151,
-      "label": "$19.3M",
-      "unit": "ARR / annualized 1T OR tokens"
-    },
-    {
-      "date": "2026-09-06",
-      "value": 19153604.570042733,
-      "label": "$19.2M",
-      "unit": "ARR / annualized 1T OR tokens"
-    },
     {
       "date": "2026-09-07",
       "value": 18399508.866812777,
@@ -2766,60 +2755,60 @@ const metricHistory = {
     },
     {
       "date": "2026-11-29",
-      "value": 9660610.206399042,
+      "value": 9660610.201594472,
       "label": "$9.7M",
       "unit": "ARR / annualized 1T OR tokens"
     },
     {
       "date": "2026-11-30",
+      "value": 9493587.635727296,
+      "label": "$9.5M",
+      "unit": "ARR / annualized 1T OR tokens"
+    },
+    {
+      "date": "2026-12-01",
+      "value": 9508605.177471513,
+      "label": "$9.5M",
+      "unit": "ARR / annualized 1T OR tokens"
+    },
+    {
+      "date": "2026-12-02",
+      "value": 9544137.88355814,
+      "label": "$9.5M",
+      "unit": "ARR / annualized 1T OR tokens"
+    },
+    {
+      "date": "2026-12-03",
+      "value": 9521321.800189855,
+      "label": "$9.5M",
+      "unit": "ARR / annualized 1T OR tokens"
+    },
+    {
+      "date": "2026-12-04",
+      "value": 9641492.563374555,
+      "label": "$9.6M",
+      "unit": "ARR / annualized 1T OR tokens"
+    },
+    {
+      "date": "2026-12-05",
+      "value": 10066943.528495392,
+      "label": "$10.1M",
+      "unit": "ARR / annualized 1T OR tokens"
+    },
+    {
+      "date": "2026-12-06",
+      "value": 10646033.671096047,
+      "label": "$10.6M",
+      "unit": "ARR / annualized 1T OR tokens"
+    },
+    {
+      "date": "2026-12-07",
       "value": 26900000,
       "label": "$26.9M",
       "unit": "ARR / annualized 1T OR tokens"
     }
   ],
   "tech_job_postings": [
-    {
-      "date": "2026-08-23",
-      "value": 74.7726394726,
-      "label": "74.7726394726",
-      "unit": "Feb 2020=100"
-    },
-    {
-      "date": "2026-08-24",
-      "value": 74.8076141535,
-      "label": "74.8076141535",
-      "unit": "Feb 2020=100"
-    },
-    {
-      "date": "2026-08-25",
-      "value": 74.8063217832,
-      "label": "74.8063217832",
-      "unit": "Feb 2020=100"
-    },
-    {
-      "date": "2026-08-26",
-      "value": 74.7745670115,
-      "label": "74.7745670115",
-      "unit": "Feb 2020=100"
-    },
-    {
-      "date": "2026-08-27",
-      "value": 74.7121364918,
-      "label": "74.7121364918",
-      "unit": "Feb 2020=100"
-    },
-    {
-      "date": "2026-08-28",
-      "value": 74.5940082926,
-      "label": "74.5940082926",
-      "unit": "Feb 2020=100"
-    },
-    {
-      "date": "2026-08-29",
-      "value": 74.6240192777,
-      "label": "74.6240192777",
-      "unit": "Feb 2020=100"
-    },
     {
       "date": "2026-08-30",
       "value": 74.6076575758,
@@ -3277,55 +3266,13 @@ const metricHistory = {
       "unit": "Feb 2020=100"
     },
     {
-      "date": "2026-11-30",
+      "date": "2026-12-07",
       "value": 81.7,
       "label": "81.7",
       "unit": "Feb 2020=100"
     }
   ],
   "llm_token_spend_index": [
-    {
-      "date": "2026-08-23",
-      "value": 1.5178,
-      "label": "$1.52",
-      "unit": "$/1M weighted"
-    },
-    {
-      "date": "2026-08-24",
-      "value": 1.5134,
-      "label": "$1.51",
-      "unit": "$/1M weighted"
-    },
-    {
-      "date": "2026-08-25",
-      "value": 1.5104,
-      "label": "$1.51",
-      "unit": "$/1M weighted"
-    },
-    {
-      "date": "2026-08-26",
-      "value": 1.4782,
-      "label": "$1.48",
-      "unit": "$/1M weighted"
-    },
-    {
-      "date": "2026-08-27",
-      "value": 1.4267,
-      "label": "$1.43",
-      "unit": "$/1M weighted"
-    },
-    {
-      "date": "2026-08-28",
-      "value": 1.3882,
-      "label": "$1.39",
-      "unit": "$/1M weighted"
-    },
-    {
-      "date": "2026-08-29",
-      "value": 1.3537,
-      "label": "$1.35",
-      "unit": "$/1M weighted"
-    },
     {
       "date": "2026-08-30",
       "value": 1.2975,
@@ -3880,54 +3827,54 @@ const metricHistory = {
     },
     {
       "date": "2026-11-30",
-      "value": 1.19,
+      "value": 1.1939,
       "label": "$1.19",
+      "unit": "$/1M weighted"
+    },
+    {
+      "date": "2026-12-01",
+      "value": 1.2097,
+      "label": "$1.21",
+      "unit": "$/1M weighted"
+    },
+    {
+      "date": "2026-12-02",
+      "value": 1.246,
+      "label": "$1.25",
+      "unit": "$/1M weighted"
+    },
+    {
+      "date": "2026-12-03",
+      "value": 1.263,
+      "label": "$1.26",
+      "unit": "$/1M weighted"
+    },
+    {
+      "date": "2026-12-04",
+      "value": 1.2877,
+      "label": "$1.29",
+      "unit": "$/1M weighted"
+    },
+    {
+      "date": "2026-12-05",
+      "value": 1.334,
+      "label": "$1.33",
+      "unit": "$/1M weighted"
+    },
+    {
+      "date": "2026-12-06",
+      "value": 1.3774,
+      "label": "$1.38",
+      "unit": "$/1M weighted"
+    },
+    {
+      "date": "2026-12-07",
+      "value": 1.38,
+      "label": "$1.38",
       "unit": "$/1M weighted"
     }
   ],
   "frontier_premium": [
-    {
-      "date": "2026-08-23",
-      "value": 4.56,
-      "label": "4.6x",
-      "unit": "frontier / open-weight"
-    },
-    {
-      "date": "2026-08-24",
-      "value": 4.26,
-      "label": "4.3x",
-      "unit": "frontier / open-weight"
-    },
-    {
-      "date": "2026-08-25",
-      "value": 3.53,
-      "label": "3.5x",
-      "unit": "frontier / open-weight"
-    },
-    {
-      "date": "2026-08-26",
-      "value": 3.55,
-      "label": "3.5x",
-      "unit": "frontier / open-weight"
-    },
-    {
-      "date": "2026-08-27",
-      "value": 3.81,
-      "label": "3.8x",
-      "unit": "frontier / open-weight"
-    },
-    {
-      "date": "2026-08-28",
-      "value": 3.36,
-      "label": "3.4x",
-      "unit": "frontier / open-weight"
-    },
-    {
-      "date": "2026-08-29",
-      "value": 2.8,
-      "label": "2.8x",
-      "unit": "frontier / open-weight"
-    },
     {
       "date": "2026-08-30",
       "value": 2.43,
@@ -4482,54 +4429,54 @@ const metricHistory = {
     },
     {
       "date": "2026-11-30",
-      "value": 7.1,
-      "label": "7.1x",
+      "value": 6.38,
+      "label": "6.4x",
+      "unit": "frontier / open-weight"
+    },
+    {
+      "date": "2026-12-01",
+      "value": 6.29,
+      "label": "6.3x",
+      "unit": "frontier / open-weight"
+    },
+    {
+      "date": "2026-12-02",
+      "value": 5.62,
+      "label": "5.6x",
+      "unit": "frontier / open-weight"
+    },
+    {
+      "date": "2026-12-03",
+      "value": 5.75,
+      "label": "5.8x",
+      "unit": "frontier / open-weight"
+    },
+    {
+      "date": "2026-12-04",
+      "value": 5.44,
+      "label": "5.4x",
+      "unit": "frontier / open-weight"
+    },
+    {
+      "date": "2026-12-05",
+      "value": 5.77,
+      "label": "5.8x",
+      "unit": "frontier / open-weight"
+    },
+    {
+      "date": "2026-12-06",
+      "value": 6.02,
+      "label": "6.0x",
+      "unit": "frontier / open-weight"
+    },
+    {
+      "date": "2026-12-07",
+      "value": 6,
+      "label": "6x",
       "unit": "frontier / open-weight"
     }
   ],
   "free_token_share": [
-    {
-      "date": "2026-08-23",
-      "value": 9.36,
-      "label": "9.4%",
-      "unit": "free token share"
-    },
-    {
-      "date": "2026-08-24",
-      "value": 8.37,
-      "label": "8.4%",
-      "unit": "free token share"
-    },
-    {
-      "date": "2026-08-25",
-      "value": 7.829999999999999,
-      "label": "7.8%",
-      "unit": "free token share"
-    },
-    {
-      "date": "2026-08-26",
-      "value": 7.829999999999999,
-      "label": "7.8%",
-      "unit": "free token share"
-    },
-    {
-      "date": "2026-08-27",
-      "value": 11.09,
-      "label": "11.1%",
-      "unit": "free token share"
-    },
-    {
-      "date": "2026-08-28",
-      "value": 12.809999999999999,
-      "label": "12.8%",
-      "unit": "free token share"
-    },
-    {
-      "date": "2026-08-29",
-      "value": 17.25,
-      "label": "17.3%",
-      "unit": "free token share"
-    },
     {
       "date": "2026-08-30",
       "value": 15.7,
@@ -5084,8 +5031,50 @@ const metricHistory = {
     },
     {
       "date": "2026-11-30",
-      "value": 6.3,
-      "label": "6.3%",
+      "value": 5.9799999999999995,
+      "label": "6.0%",
+      "unit": "free token share"
+    },
+    {
+      "date": "2026-12-01",
+      "value": 5.71,
+      "label": "5.7%",
+      "unit": "free token share"
+    },
+    {
+      "date": "2026-12-02",
+      "value": 7.03,
+      "label": "7.0%",
+      "unit": "free token share"
+    },
+    {
+      "date": "2026-12-03",
+      "value": 6.6000000000000005,
+      "label": "6.6%",
+      "unit": "free token share"
+    },
+    {
+      "date": "2026-12-04",
+      "value": 8.63,
+      "label": "8.6%",
+      "unit": "free token share"
+    },
+    {
+      "date": "2026-12-05",
+      "value": 10.15,
+      "label": "10.2%",
+      "unit": "free token share"
+    },
+    {
+      "date": "2026-12-06",
+      "value": 11.07,
+      "label": "11.1%",
+      "unit": "free token share"
+    },
+    {
+      "date": "2026-12-07",
+      "value": 11.1,
+      "label": "11.1%",
       "unit": "free token share"
     }
   ],
@@ -5139,7 +5128,7 @@ const metricHistory = {
       "unit": "CapEx / OCF"
     },
     {
-      "date": "2026-11-30",
+      "date": "2026-12-07",
       "value": 94,
       "label": "94%",
       "unit": "CapEx / OCF"
@@ -5289,6 +5278,12 @@ const metricHistory = {
       "value": 60,
       "label": "60",
       "unit": "分"
+    },
+    {
+      "date": "2026-12-07",
+      "value": 60,
+      "label": "60",
+      "unit": "分"
     }
   ],
   "aa_cn_score": [
@@ -5435,51 +5430,15 @@ const metricHistory = {
       "value": 51,
       "label": "51",
       "unit": "分"
+    },
+    {
+      "date": "2026-12-07",
+      "value": 51,
+      "label": "51",
+      "unit": "分"
     }
   ],
   "openrouter_us_tokens": [
-    {
-      "date": "2026-08-31",
-      "value": 3.407884063708,
-      "label": "3.4T",
-      "unit": "万亿/日"
-    },
-    {
-      "date": "2026-09-01",
-      "value": 4.18938337528,
-      "label": "4.2T",
-      "unit": "万亿/日"
-    },
-    {
-      "date": "2026-09-02",
-      "value": 5.3889445804,
-      "label": "5.4T",
-      "unit": "万亿/日"
-    },
-    {
-      "date": "2026-09-03",
-      "value": 4.206237067574,
-      "label": "4.2T",
-      "unit": "万亿/日"
-    },
-    {
-      "date": "2026-09-04",
-      "value": 3.967473433674,
-      "label": "4T",
-      "unit": "万亿/日"
-    },
-    {
-      "date": "2026-09-05",
-      "value": 3.890013378781,
-      "label": "3.9T",
-      "unit": "万亿/日"
-    },
-    {
-      "date": "2026-09-06",
-      "value": 3.950379811501,
-      "label": "4T",
-      "unit": "万亿/日"
-    },
     {
       "date": "2026-09-07",
       "value": 4.919532182877,
@@ -5986,54 +5945,54 @@ const metricHistory = {
     },
     {
       "date": "2026-11-30",
-      "value": 5.3,
-      "label": "5.3",
+      "value": 6.282256801762,
+      "label": "6.3T",
+      "unit": "万亿/日"
+    },
+    {
+      "date": "2026-12-01",
+      "value": 6.452668630879,
+      "label": "6.5T",
+      "unit": "万亿/日"
+    },
+    {
+      "date": "2026-12-02",
+      "value": 7.151551860334,
+      "label": "7.2T",
+      "unit": "万亿/日"
+    },
+    {
+      "date": "2026-12-03",
+      "value": 7.395776236713,
+      "label": "7.4T",
+      "unit": "万亿/日"
+    },
+    {
+      "date": "2026-12-04",
+      "value": 6.254477619479,
+      "label": "6.3T",
+      "unit": "万亿/日"
+    },
+    {
+      "date": "2026-12-05",
+      "value": 4.41392314525,
+      "label": "4.4T",
+      "unit": "万亿/日"
+    },
+    {
+      "date": "2026-12-06",
+      "value": 4.427471681685,
+      "label": "4.4T",
+      "unit": "万亿/日"
+    },
+    {
+      "date": "2026-12-07",
+      "value": 6.1,
+      "label": "6.1",
       "unit": "万亿/日"
     }
   ],
   "openrouter_cn_tokens": [
-    {
-      "date": "2026-08-31",
-      "value": 8.781568952262,
-      "label": "8.8T",
-      "unit": "万亿/日"
-    },
-    {
-      "date": "2026-09-01",
-      "value": 9.801360106018,
-      "label": "9.8T",
-      "unit": "万亿/日"
-    },
-    {
-      "date": "2026-09-02",
-      "value": 10.807668534847,
-      "label": "10.8T",
-      "unit": "万亿/日"
-    },
-    {
-      "date": "2026-09-03",
-      "value": 11.898959023606,
-      "label": "11.9T",
-      "unit": "万亿/日"
-    },
-    {
-      "date": "2026-09-04",
-      "value": 11.825665693918,
-      "label": "11.8T",
-      "unit": "万亿/日"
-    },
-    {
-      "date": "2026-09-05",
-      "value": 8.958359641071,
-      "label": "9T",
-      "unit": "万亿/日"
-    },
-    {
-      "date": "2026-09-06",
-      "value": 7.804244902314,
-      "label": "7.8T",
-      "unit": "万亿/日"
-    },
     {
       "date": "2026-09-07",
       "value": 11.299752327977,
@@ -6534,14 +6493,56 @@ const metricHistory = {
     },
     {
       "date": "2026-11-29",
-      "value": 28.989449474682,
+      "value": 28.989449604374,
       "label": "29T",
       "unit": "万亿/日"
     },
     {
       "date": "2026-11-30",
-      "value": 27.1,
-      "label": "27.1",
+      "value": 29.863345549958,
+      "label": "29.9T",
+      "unit": "万亿/日"
+    },
+    {
+      "date": "2026-12-01",
+      "value": 26.742135411319,
+      "label": "26.7T",
+      "unit": "万亿/日"
+    },
+    {
+      "date": "2026-12-02",
+      "value": 22.752341827283,
+      "label": "22.8T",
+      "unit": "万亿/日"
+    },
+    {
+      "date": "2026-12-03",
+      "value": 24.226648587859,
+      "label": "24.2T",
+      "unit": "万亿/日"
+    },
+    {
+      "date": "2026-12-04",
+      "value": 20.711329146374,
+      "label": "20.7T",
+      "unit": "万亿/日"
+    },
+    {
+      "date": "2026-12-05",
+      "value": 15.050677492832,
+      "label": "15.1T",
+      "unit": "万亿/日"
+    },
+    {
+      "date": "2026-12-06",
+      "value": 14.720950033557,
+      "label": "14.7T",
+      "unit": "万亿/日"
+    },
+    {
+      "date": "2026-12-07",
+      "value": 22,
+      "label": "22",
       "unit": "万亿/日"
     }
   ],
@@ -6686,6 +6687,12 @@ const metricHistory = {
     },
     {
       "date": "2026-11-30",
+      "value": 1.6,
+      "label": "$1.6",
+      "unit": "美元/百万 token"
+    },
+    {
+      "date": "2026-12-07",
       "value": 1.6,
       "label": "$1.6",
       "unit": "美元/百万 token"
@@ -6835,6 +6842,12 @@ const metricHistory = {
       "value": 1.7,
       "label": "$1.7",
       "unit": "美元/用户/月"
+    },
+    {
+      "date": "2026-12-07",
+      "value": 1.7,
+      "label": "$1.7",
+      "unit": "美元/用户/月"
     }
   ],
   "anthropic_app_revenue": [
@@ -6978,6 +6991,12 @@ const metricHistory = {
     },
     {
       "date": "2026-11-30",
+      "value": 2.8,
+      "label": "$2.8",
+      "unit": "美元/用户/月"
+    },
+    {
+      "date": "2026-12-07",
       "value": 2.8,
       "label": "$2.8",
       "unit": "美元/用户/月"
@@ -7127,6 +7146,12 @@ const metricHistory = {
       "value": 101500000000,
       "label": "$101.5B",
       "unit": "十亿美元"
+    },
+    {
+      "date": "2026-12-07",
+      "value": 101500000000,
+      "label": "$101.5B",
+      "unit": "十亿美元"
     }
   ],
   "big5_bond_issuance": [
@@ -7270,6 +7295,12 @@ const metricHistory = {
     },
     {
       "date": "2026-11-30",
+      "value": 25000000000,
+      "label": "$25B",
+      "unit": "十亿美元"
+    },
+    {
+      "date": "2026-12-07",
       "value": 25000000000,
       "label": "$25B",
       "unit": "十亿美元"
@@ -7419,39 +7450,15 @@ const metricHistory = {
       "value": 86.4,
       "label": "86.4",
       "unit": "bp"
+    },
+    {
+      "date": "2026-12-07",
+      "value": 86.4,
+      "label": "86.4",
+      "unit": "bp"
     }
   ],
   "ig_credit_spread": [
-    {
-      "date": "2026-07-13",
-      "value": 0.78,
-      "label": "0.8ppt",
-      "unit": "US IG OAS"
-    },
-    {
-      "date": "2026-07-14",
-      "value": 0.79,
-      "label": "0.8ppt",
-      "unit": "US IG OAS"
-    },
-    {
-      "date": "2026-07-15",
-      "value": 0.79,
-      "label": "0.8ppt",
-      "unit": "US IG OAS"
-    },
-    {
-      "date": "2026-07-16",
-      "value": 0.78,
-      "label": "0.8ppt",
-      "unit": "US IG OAS"
-    },
-    {
-      "date": "2026-07-17",
-      "value": 0.79,
-      "label": "0.8ppt",
-      "unit": "US IG OAS"
-    },
     {
       "date": "2026-07-20",
       "value": 0.78,
@@ -8017,9 +8024,39 @@ const metricHistory = {
       "unit": "US IG OAS"
     },
     {
-      "date": "2026-11-30",
-      "value": 1,
+      "date": "2026-11-27",
+      "value": 0.97,
       "label": "1ppt",
+      "unit": "US IG OAS"
+    },
+    {
+      "date": "2026-11-30",
+      "value": 0.96,
+      "label": "1ppt",
+      "unit": "US IG OAS"
+    },
+    {
+      "date": "2026-12-01",
+      "value": 0.95,
+      "label": "1ppt",
+      "unit": "US IG OAS"
+    },
+    {
+      "date": "2026-12-02",
+      "value": 0.94,
+      "label": "0.9ppt",
+      "unit": "US IG OAS"
+    },
+    {
+      "date": "2026-12-03",
+      "value": 0.93,
+      "label": "0.9ppt",
+      "unit": "US IG OAS"
+    },
+    {
+      "date": "2026-12-07",
+      "value": 0.9,
+      "label": "0.9ppt",
       "unit": "US IG OAS"
     }
   ],
@@ -8164,6 +8201,12 @@ const metricHistory = {
     },
     {
       "date": "2026-11-30",
+      "value": 3.75,
+      "label": "3.75",
+      "unit": "分"
+    },
+    {
+      "date": "2026-12-07",
       "value": 3.75,
       "label": "3.75",
       "unit": "分"
@@ -8313,77 +8356,83 @@ const metricHistory = {
       "value": 267200000000,
       "label": "$267.2B",
       "unit": "十亿美元"
+    },
+    {
+      "date": "2026-12-07",
+      "value": 267200000000,
+      "label": "$267.2B",
+      "unit": "十亿美元"
     }
   ],
   "tech_finance_employment": [
     {
-      "date": "2025-12-01",
-      "value": 1532.343294141487,
-      "label": 1532.3,
-      "unit": "万人"
-    },
-    {
       "date": "2026-01-01",
-      "value": 1528.2996048510374,
-      "label": 1528.3,
+      "value": 1527.2836718701851,
+      "label": 1527.3,
       "unit": "万人"
     },
     {
       "date": "2026-02-01",
-      "value": 1528.2055655652127,
-      "label": 1528.2,
+      "value": 1527.1896950967184,
+      "label": 1527.2,
       "unit": "万人"
     },
     {
       "date": "2026-03-01",
-      "value": 1526.1635696444541,
-      "label": 1526.2,
-      "unit": "万人"
-    },
-    {
-      "date": "2026-04-01",
-      "value": 1526.250891838434,
-      "label": 1526.3,
-      "unit": "万人"
-    },
-    {
-      "date": "2026-05-01",
-      "value": 1525.0350982145612,
-      "label": 1525,
-      "unit": "万人"
-    },
-    {
-      "date": "2026-06-01",
-      "value": 1525.088834949318,
+      "value": 1525.1490565871609,
       "label": 1525.1,
       "unit": "万人"
     },
     {
+      "date": "2026-04-01",
+      "value": 1525.2363207339513,
+      "label": 1525.2,
+      "unit": "万人"
+    },
+    {
+      "date": "2026-05-01",
+      "value": 1524.0213353055635,
+      "label": 1524,
+      "unit": "万人"
+    },
+    {
+      "date": "2026-06-01",
+      "value": 1524.075036318973,
+      "label": 1524.1,
+      "unit": "万人"
+    },
+    {
       "date": "2026-07-01",
-      "value": 1524.8403025510677,
-      "label": 1524.8,
+      "value": 1523.8266691319545,
+      "label": 1523.8,
       "unit": "万人"
     },
     {
       "date": "2026-08-01",
-      "value": 1523.5573380087487,
-      "label": 1523.6,
+      "value": 1522.5445574368048,
+      "label": 1522.5,
       "unit": "万人"
     },
     {
       "date": "2026-09-01",
-      "value": 1522.1870512724504,
-      "label": 1522.2,
+      "value": 1521.249020488303,
+      "label": 1521.2,
       "unit": "万人"
     },
     {
       "date": "2026-10-01",
+      "value": 1524.0817489456492,
+      "label": 1524.1,
+      "unit": "万人"
+    },
+    {
+      "date": "2026-11-01",
       "value": 1524.8,
       "label": 1524.8,
       "unit": "万人"
     },
     {
-      "date": "2026-11-30",
+      "date": "2026-12-07",
       "value": 1524.8,
       "label": "1524.8",
       "unit": "万人"
@@ -8530,6 +8579,12 @@ const metricHistory = {
     },
     {
       "date": "2026-11-30",
+      "value": 46,
+      "label": "46%",
+      "unit": "%"
+    },
+    {
+      "date": "2026-12-07",
       "value": 46,
       "label": "46%",
       "unit": "%"
@@ -8691,6 +8746,12 @@ const metricHistory = {
       "value": 59300000000,
       "label": "$59.3B",
       "unit": "十亿美元"
+    },
+    {
+      "date": "2026-12-07",
+      "value": 59300000000,
+      "label": "$59.3B",
+      "unit": "十亿美元"
     }
   ],
   "hyperscaler_fcf": [
@@ -8743,7 +8804,7 @@ const metricHistory = {
       "unit": "OCF-CapEx"
     },
     {
-      "date": "2026-11-30",
+      "date": "2026-12-07",
       "value": 9500000000,
       "label": "$9.5B",
       "unit": "十亿美元"
@@ -8799,7 +8860,7 @@ const metricHistory = {
       "unit": "liabilities/equity"
     },
     {
-      "date": "2026-11-30",
+      "date": "2026-12-07",
       "value": 43,
       "label": "43%",
       "unit": "Big 5 负债权益比"
